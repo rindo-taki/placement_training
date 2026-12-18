@@ -37,4 +37,4 @@ int main()
         printf("invalid shopping amount");
     } 
     return 0;
-}
+}  

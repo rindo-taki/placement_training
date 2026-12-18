@@ -1,0 +1,1 @@
+//searching is the processor of finding a perticulat element or value from a collection of data there are two important te v
